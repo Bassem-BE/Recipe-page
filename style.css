@@ -1,0 +1,150 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Young Serif' 'Outfit' ;
+    font-size: 16px;
+    margin: 0;
+   
+    background-color: hsl(30, 54%, 90%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+    min-height: 100vh;
+}
+
+.box{
+    width: 100%;
+    max-width: 375px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: hsl(0, 0%, 100%);
+}
+.box img{
+    width:100%;
+    height: auto;
+    border-radius: 10px;
+}
+h1{
+    font-size: 40px;
+}
+p{
+    font-size: 15px;
+}
+
+
+.Preparation{
+    background:  hsl(330, 100%, 98%);
+    border-radius: 10px;
+    padding: 5px 0;
+    margin: 20px 0;
+    font-family: 'Outfit';
+    font-size: 12px;
+}
+.Preparation h2{
+    color: hsl(14, 45%, 36%);
+    padding-left: 26px;
+
+}
+.Preparation ul li{
+    color: hsl(30, 10%, 34%);
+    padding: 5px 15px;
+}
+
+
+    
+
+h3{
+    color: hsl(332, 51%, 32%);
+    font-size: 26px;
+
+}
+.Ingredients ul li{
+    color: hsl(30, 10%, 34%);
+    padding: 5px 15px;
+}
+.Ingredients ul{
+    padding-left: 20px ;
+}
+
+.Instructions ol li{
+    color: hsl(30, 10%, 34%);
+    padding: 5px 15px;
+    font-size: 14px;
+}
+.Instructions ol{
+    padding-left: 20px ;
+}
+ol li::marker{
+    color: hsl(332, 51%, 32%) ;
+    font-weight: 700;
+}
+
+
+
+.Nutrition table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+
+.Nutrition tr {
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.Nutrition tr:last-child {
+    border-bottom: none;
+}
+
+.Nutrition td {
+    padding: 12px 20px;
+    font-size: 14px;
+}
+
+.Nutrition td:first-child {
+    color: hsl(30, 10%, 34%);
+}
+
+.Nutrition td:last-child {
+    color: hsl(14, 45%, 36%);
+    font-weight: 700;
+}
+
+hr {
+    border: none;            
+    height: 1px;             
+    background-color: hsl(30, 18%, 87%);
+    margin: 16px 0;           
+}
+
+
+
+
+
+@media (max-width: 375px){
+    .box{
+        padding: 0;
+        border-radius: 0;
+    }
+
+   .content{
+        padding: 15px;
+    }
+
+    .box img{
+        border-radius: 0;
+    }
+}
+
+   @media (min-width: 375px){ 
+    .box {
+        max-width: 600px; 
+        padding: 25px; 
+        border-radius: 15px; 
+    }
+
+    .box img {
+        border-radius:10px; 
+    }
+}
